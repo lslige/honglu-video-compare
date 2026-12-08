@@ -1,14 +1,16 @@
-# Video Compare · Synchronized video workspace
+# Honglu Video Compare · Synchronized multi-video comparison
 
 [简体中文](README.md) · [English](README.en.md)
 
+By Honglu · [Creator website](https://honglu-mengyi-ai.pages.dev/)
+
 **One screen. Every detail in view.**
 
-Video Compare is a free tool for reviewing videos on a shared timeline. Step through frames, compare two versions with a wipe, or highlight differences when checking edits, subtitles, and visual changes.
+Honglu Video Compare is a free tool for reviewing videos on a shared timeline. Step through frames, compare two versions with a wipe, or highlight differences when checking edits, subtitles, and visual changes.
 
 Videos are processed in your browser on your own device and are not uploaded to a server. No account is required. An official offline package is also available.
 
-[Open Video Compare](https://lslige.github.io/video-sync-compare/) · [Download the offline package](https://github.com/lslige/video-sync-compare/releases/latest)
+[Open Honglu Video Compare](https://lslige.github.io/video-sync-compare/) · [Download the offline package](https://github.com/lslige/video-sync-compare/releases/latest)
 
 ## Features
 
@@ -19,6 +21,22 @@ Videos are processed in your browser on your own device and are not uploaded to 
 - **Exports at a shared moment**: download a PNG contact sheet that preserves each video's aspect ratio, or export offsets, frame rates, loops, and bookmarks as JSON.
 - **Audio, themes, and languages**: choose which video to listen to, switch between paper white and neutral charcoal, and use one of 11 interface languages.
 - **Resume a comparison**: keep history in your local browser. Restoring it may require selecting the original files again or granting file access.
+
+## Batch comparison CLI for agents
+
+The web app reviews 2–4 videos together. The `tongping` CLI accepts any number of inputs, compares each alternative against a reference, or pages split images at up to 4 videos per group. It supports multiple timestamps, all three comparison modes, PNG / JSON artifacts, and a batch manifest.
+
+Download `tongping-cli-0.1.1.tgz` from the [official release page](https://github.com/lslige/video-sync-compare/releases/latest). Node.js 20+ and local Chrome / Chromium are required:
+
+```bash
+npm install -g ./tongping-cli-0.1.1.tgz
+tongping --help
+tongping schema --json
+tongping plan --config jobs.json --json
+tongping batch --config jobs.json --out ./results --jobs 2 --json
+```
+
+With `--json`, stdout contains one JSON object and progress goes to stderr. Concurrency defaults to 1 and accepts 1–4. Videos stay on your device, existing output is never overwritten, and invalid source times or decoding failures are recorded individually. Configuration examples and full instructions are included in the package. Verified on macOS Chrome; Windows/Linux are not yet tested.
 
 ## Getting started
 
@@ -47,7 +65,7 @@ Difference highlighting shows RGB differences; it is not a video-quality score. 
 
 ## License and free use
 
-Video Compare is **free-to-use proprietary software; its application development source is private**. This repository contains official browser runtime files, documentation, and release packages under the [Video Compare Free Use License](LICENSE).
+Honglu Video Compare is **free-to-use proprietary software; its application development source is private**. This repository contains official browser runtime files, documentation, and release packages under the [Honglu Video Compare Free Use License](LICENSE).
 
 Personal, educational, and internal organizational use, including internal commercial use, are permitted. Written permission from the author is required to reuse application source, publish modified software, run mirror websites or white-label services, or embed the software in another product. These software redistribution restrictions do not apply to your own videos, screenshots, or exported data.
 
@@ -61,4 +79,4 @@ Report problems or suggest improvements through [Issues](https://github.com/lsli
 
 Interaction references: [Vivict](https://github.com/vivictorg/vivict), [video-compare](https://github.com/pixop/video-compare), [video-compare-player](https://github.com/renningg/video-compare-player), and [Kinovea](https://github.com/Kinovea/Kinovea). The interface uses Instrument Sans.
 
-Copyright © 2026 [lslige](https://github.com/lslige). All rights reserved.
+Copyright © 2026 [Honglu (lslige)](https://github.com/lslige). All rights reserved.

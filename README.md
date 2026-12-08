@@ -1,14 +1,16 @@
-# 同屏 · 视频同步对比工作台
+# 红炉同屏 · 多视频同步对比
 
 [简体中文](README.md) · [English](README.en.md)
 
+红炉出品 · [作者网站](https://honglu-mengyi-ai.pages.dev/)
+
 **一屏之内，细微自见。**
 
-同屏是一款免费的视频对比工具。把几路视频放在同一条时间线上，逐帧查看、滑动比较或高亮差异，方便核对不同版本的剪辑、字幕与画面效果。
+红炉同屏是一款免费的视频对比工具。把几路视频放在同一条时间线上，逐帧查看、滑动比较或高亮差异，方便核对不同版本的剪辑、字幕与画面效果。
 
 视频在本机浏览器中处理，不上传到服务器。无需注册账号；支持下载官方离线包后使用。
 
-[打开同屏](https://lslige.github.io/video-sync-compare/) · [下载离线包](https://github.com/lslige/video-sync-compare/releases/latest)
+[打开红炉同屏](https://lslige.github.io/video-sync-compare/) · [下载离线包](https://github.com/lslige/video-sync-compare/releases/latest)
 
 ## 功能概览
 
@@ -19,6 +21,22 @@
 - **同一时刻导出**：按原始比例拼接各路截图，下载 PNG，或导出包含偏移、帧率、循环与书签的 JSON。
 - **声音、主题与语言**：按视频切换音源，支持纸白与中性炭黑主题，以及 11 种界面语言。
 - **继续上次的对比**：在本机浏览器中保存历史；恢复时可能需要重新选择或授权访问原文件。
+
+## Agent 批量对比 CLI
+
+网页版适合同时审看 2～4 路视频；`tongping` CLI 可提交任意数量的视频，按基准逐个对比，或每组最多 4 路自动拼接。支持多个时间点、三种对比方式、逐张 PNG / JSON 和批量结果清单。
+
+从[官方发布页](https://github.com/lslige/video-sync-compare/releases/latest)下载 `tongping-cli-0.1.1.tgz`。需要 Node.js 20+ 和本机 Chrome / Chromium：
+
+```bash
+npm install -g ./tongping-cli-0.1.1.tgz
+tongping --help
+tongping schema --json
+tongping plan --config jobs.json --json
+tongping batch --config jobs.json --out ./results --jobs 2 --json
+```
+
+`--json` 的 stdout 只输出一个 JSON 对象，进度写入 stderr。并发默认 1，可设 1～4。视频在本机处理，已有输出不覆盖；源时间越界或解码失败会逐项记录错误。配置示例与完整说明包含在安装包内。CLI 的 macOS Chrome 路径已验证，Windows/Linux 尚未实测。
 
 ## 开始使用
 
@@ -47,7 +65,7 @@
 
 ## 许可与免费使用
 
-同屏是**免费使用的专有软件，应用开发源码不公开**。本仓库提供官方网页运行文件、文档及发布包，按[同屏免费使用许可](LICENSE)授权。
+红炉同屏是**免费使用的专有软件，应用开发源码不公开**。本仓库提供官方网页运行文件、文档及发布包，按[红炉同屏免费使用许可](LICENSE)授权。
 
 允许个人、教育及组织内部使用，包括商业工作中的内部使用。未经作者书面许可，不得复用应用源码、修改并发布软件、建立镜像站、白标服务或将其嵌入其他产品。您自己的视频、截图及导出数据不受这些软件再发布限制。
 
@@ -61,4 +79,4 @@
 
 交互参考：[Vivict](https://github.com/vivictorg/vivict)、[video-compare](https://github.com/pixop/video-compare)、[video-compare-player](https://github.com/renningg/video-compare-player) 与 [Kinovea](https://github.com/Kinovea/Kinovea)。界面使用 Instrument Sans 字体。
 
-Copyright © 2026 [lslige](https://github.com/lslige). All rights reserved.
+Copyright © 2026 [红炉（lslige）](https://github.com/lslige). All rights reserved.
