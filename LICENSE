@@ -1,0 +1,92 @@
+同屏免费使用许可 / Video Compare Free Use License
+版本 / Version: 1.0
+Copyright (c) 2026 lslige. All rights reserved.
+
+中文
+
+1. 免费使用
+作者授予您免费、非独占、不可转让的使用许可。您可以通过官方网页，
+或下载官方发布文件后，在个人设备及组织内部使用同屏。
+该许可包含个人用途、教育用途及商业工作中的内部使用。
+为上述用途所需的本地副本、浏览器缓存及个人备份属于允许范围。
+
+2. 软件复用与再发布
+除上述使用所必需的副本及适用法律强制允许的情形外，未经作者事先
+书面许可，不得复制、修改、制作衍生软件、再分发、转售、再许可、
+嵌入其他产品，或将同屏及其修改版本作为镜像网站、白标产品或
+托管服务向他人提供。欢迎分享官方网页及官方发布页的链接。
+本许可不是开源许可证，也不授予应用源码的复用或衍生发布权。
+发布文件可以被浏览器查看，不代表作者放弃版权或授予额外权利。
+
+3. 用户素材与输出
+您的视频、备注、截图及导出数据不因使用本软件而转移给作者。
+在您拥有相应素材权利的前提下，可以自行使用和分享这些输出，
+也可以将其用于商业工作。本许可对软件再发布的限制不适用于
+您自己的素材和输出。
+
+4. 第三方组件
+第三方组件及字体按其各自许可证提供，不受本许可中的限制替代。
+本发布包含 Instrument Sans 字体，其 SIL Open Font License 1.1
+及版权声明位于 assets/fonts/InstrumentSans-OFL.txt。
+第三方说明见 THIRD_PARTY_NOTICES.md。
+
+5. 无保证
+在适用法律允许的范围内，软件按“现状”提供，不附带任何明示或
+默示保证，包括适销性、特定用途适用性及不侵权保证。
+在适用法律允许的范围内，作者不承担因使用或无法使用本软件
+产生的损害责任。法律规定不得排除的权利及责任不受本条款影响。
+
+6. 许可范围与联系
+本许可适用于随附本文件的官方发布版本，不追溯撤销此前合法
+取得的权利。作者保留所有未明确授予的权利。
+额外授权请通过 https://github.com/lslige 联系作者。
+如中英文文本存在解释差异，以中文文本为准。
+
+English
+
+1. Free use
+The author grants you a free, non-exclusive, non-transferable license to use
+Video Compare through its official website or official downloadable release,
+on your personal devices and within your organization. This includes personal,
+educational, and internal commercial use. Local copies, browser caches, and
+personal backups necessary for these uses are permitted.
+
+2. Software reuse and redistribution
+Except for copies necessary for the permitted uses above and activities that
+applicable law mandatorily permits, prior written permission from the author is
+required to copy, modify, create derivative software, redistribute, sell,
+sublicense, embed in another product, or offer the software or modified versions
+as a mirror website, white-label product, or hosted service. You may share links
+to the official website and official release page.
+This is not an open-source license and does not grant rights to reuse the
+application source or distribute derivative software. The fact that a browser
+can inspect distributed files does not waive copyright or grant additional rights.
+
+3. Your media and outputs
+Using the software does not transfer ownership of your videos, notes,
+screenshots, or exported data to the author. Subject to your rights in the
+underlying material, you may use and share these outputs, including in
+commercial work. Software redistribution restrictions do not apply to your
+own media and outputs.
+
+4. Third-party components
+Third-party components and fonts remain governed by their own licenses, which
+are not replaced by the restrictions in this license. This distribution
+includes Instrument Sans under the SIL Open Font License 1.1. Its license
+and copyright notice are in assets/fonts/InstrumentSans-OFL.txt.
+See THIRD_PARTY_NOTICES.md for details.
+
+5. No warranty
+To the extent permitted by applicable law, the software is provided "AS IS",
+without express or implied warranties, including warranties of merchantability,
+fitness for a particular purpose, and non-infringement. To the extent permitted
+by applicable law, the author is not liable for damages arising from the use
+of, or inability to use, the software. Mandatory legal rights and liabilities
+are unaffected.
+
+6. Scope and contact
+These terms accompany the official release supplied with this file and do
+not retroactively remove rights already lawfully granted. All rights not
+expressly granted are reserved. Contact https://github.com/lslige for
+additional permissions. If the Chinese and English texts differ in
+interpretation, the Chinese text prevails.
