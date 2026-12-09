@@ -10,7 +10,7 @@ Honglu Video Compare is a free tool for reviewing videos on a shared timeline. S
 
 Videos are processed in your browser on your own device and are not uploaded to a server. No account is required. An official offline package is also available.
 
-[Open Honglu Video Compare](https://lslige.github.io/video-sync-compare/) · [Download the offline package](https://github.com/lslige/video-sync-compare/releases/latest)
+[Open Honglu Video Compare](https://lslige.github.io/honglu-video-compare/) · [Download the offline package](https://github.com/lslige/honglu-video-compare/releases/latest)
 
 ## Features
 
@@ -26,10 +26,10 @@ Videos are processed in your browser on your own device and are not uploaded to 
 
 The web app reviews 2–4 videos together. The `tongping` CLI accepts any number of inputs, compares each alternative against a reference, or pages split images at up to 4 videos per group. It supports multiple timestamps, all three comparison modes, PNG / JSON artifacts, and a batch manifest.
 
-Download `tongping-cli-0.1.1.tgz` from the [official release page](https://github.com/lslige/video-sync-compare/releases/latest). Node.js 20+ and local Chrome / Chromium are required:
+Download `tongping-cli-0.1.2.tgz` from the [official release page](https://github.com/lslige/honglu-video-compare/releases/latest). Node.js 20+ and local Chrome / Chromium are required:
 
 ```bash
-npm install -g ./tongping-cli-0.1.1.tgz
+npm install -g ./tongping-cli-0.1.2.tgz
 tongping --help
 tongping schema --json
 tongping plan --config jobs.json --json
@@ -40,11 +40,11 @@ With `--json`, stdout contains one JSON object and progress goes to stderr. Conc
 
 ## Getting started
 
-1. Open the [web app](https://lslige.github.io/video-sync-compare/), select your videos, or drag files into the window.
+1. Open the [web app](https://lslige.github.io/honglu-video-compare/), select your videos, or drag files into the window.
 2. Press Play. If you need to align sources, adjust the offset below the relevant video; the other sources keep their offsets.
 3. Choose a comparison mode, or use loops, bookmarks, and exports to inspect details.
 
-For offline use, download the [latest release](https://github.com/lslige/video-sync-compare/releases/latest), extract the entire package, and open `index.html` in Chrome. Keep its `assets` directory and license files alongside it.
+For offline use, download the [latest release](https://github.com/lslige/honglu-video-compare/releases/latest), extract the entire package, and open `index.html` in Chrome. Keep its `assets` directory and license files alongside it.
 
 Keyboard shortcuts:
 
@@ -73,7 +73,7 @@ Third-party fonts retain their original licenses; see [Third-party notices](THIR
 
 ## Feedback
 
-Report problems or suggest improvements through [Issues](https://github.com/lslige/video-sync-compare/issues). Include your browser version, reproduction steps, and video specifications. Please avoid attaching private source media.
+Report problems or suggest improvements through [Issues](https://github.com/lslige/honglu-video-compare/issues). Include your browser version, reproduction steps, and video specifications. Please avoid attaching private source media.
 
 ## Acknowledgments
 

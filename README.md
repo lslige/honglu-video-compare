@@ -10,7 +10,7 @@
 
 视频在本机浏览器中处理，不上传到服务器。无需注册账号；支持下载官方离线包后使用。
 
-[打开红炉同屏](https://lslige.github.io/video-sync-compare/) · [下载离线包](https://github.com/lslige/video-sync-compare/releases/latest)
+[打开红炉同屏](https://lslige.github.io/honglu-video-compare/) · [下载离线包](https://github.com/lslige/honglu-video-compare/releases/latest)
 
 ## 功能概览
 
@@ -26,10 +26,10 @@
 
 网页版适合同时审看 2～4 路视频；`tongping` CLI 可提交任意数量的视频，按基准逐个对比，或每组最多 4 路自动拼接。支持多个时间点、三种对比方式、逐张 PNG / JSON 和批量结果清单。
 
-从[官方发布页](https://github.com/lslige/video-sync-compare/releases/latest)下载 `tongping-cli-0.1.1.tgz`。需要 Node.js 20+ 和本机 Chrome / Chromium：
+从[官方发布页](https://github.com/lslige/honglu-video-compare/releases/latest)下载 `tongping-cli-0.1.2.tgz`。需要 Node.js 20+ 和本机 Chrome / Chromium：
 
 ```bash
-npm install -g ./tongping-cli-0.1.1.tgz
+npm install -g ./tongping-cli-0.1.2.tgz
 tongping --help
 tongping schema --json
 tongping plan --config jobs.json --json
@@ -40,11 +40,11 @@ tongping batch --config jobs.json --out ./results --jobs 2 --json
 
 ## 开始使用
 
-1. 打开[在线版](https://lslige.github.io/video-sync-compare/)，点击「选择视频」，或把文件拖入窗口。
+1. 打开[在线版](https://lslige.github.io/honglu-video-compare/)，点击「选择视频」，或把文件拖入窗口。
 2. 点击底部播放键。需要校准时，在对应视频下方调整偏移；其余视频保持原位。
 3. 切换对比方式，或使用循环、书签与截图导出核对细节。
 
-离线使用时，下载[最新发布包](https://github.com/lslige/video-sync-compare/releases/latest)，完整解压后用 Chrome 打开 `index.html`。保留同目录中的 `assets` 文件夹和许可文件。
+离线使用时，下载[最新发布包](https://github.com/lslige/honglu-video-compare/releases/latest)，完整解压后用 Chrome 打开 `index.html`。保留同目录中的 `assets` 文件夹和许可文件。
 
 常用快捷键：
 
@@ -73,7 +73,7 @@ tongping batch --config jobs.json --out ./results --jobs 2 --json
 
 ## 反馈
 
-遇到问题或有功能建议，可以在 [Issues](https://github.com/lslige/video-sync-compare/issues) 留下反馈。说明浏览器版本、操作步骤和视频规格即可；请勿提交不便公开的原始素材。
+遇到问题或有功能建议，可以在 [Issues](https://github.com/lslige/honglu-video-compare/issues) 留下反馈。说明浏览器版本、操作步骤和视频规格即可；请勿提交不便公开的原始素材。
 
 ## 致谢
 
