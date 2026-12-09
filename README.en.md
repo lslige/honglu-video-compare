@@ -18,7 +18,7 @@ Videos are processed in your browser on your own device and are not uploaded to 
 - **Three comparison modes**: view videos separately, drag a wipe divider between two sources, or highlight their RGB differences.
 - **Frame stepping and offsets**: choose 1, 5, 10, or 30 frames per step; the default is 5. Drag the ruler or enter a frame offset to adjust one video independently.
 - **Loops and bookmarks**: repeat the nearby 5 seconds with one click or choose your own range. Save the current position and add notes later.
-- **Exports at a shared moment**: download a PNG contact sheet that preserves each video's aspect ratio, or export offsets, frame rates, loops, and bookmarks as JSON.
+- **Screenshots at a shared moment**: copy the image directly or download a PNG contact sheet that preserves each video's aspect ratio, with file names and a master-time header. Press Esc to close the preview.
 - **Audio, themes, and languages**: choose which video to listen to, switch between paper white and neutral charcoal, and use one of 11 interface languages.
 - **Resume a comparison**: keep history in your local browser. Restoring it may require selecting the original files again or granting file access.
 
@@ -61,7 +61,7 @@ Videos, offsets, bookmarks, and history are processed or stored locally. The app
 
 The latest Chrome is recommended. Format support depends on your browser and device's decoding capabilities. Multiple 4K streams, high bitrates, and complex codecs may still be limited by your hardware.
 
-Difference highlighting shows RGB differences; it is not a video-quality score. Browser time-based seeking cannot guarantee mathematically identical frame positions across codecs or variable-frame-rate sources. Importing exported JSON parameters is not currently supported.
+Difference highlighting shows RGB differences; it is not a video-quality score. Browser time-based seeking cannot guarantee mathematically identical frame positions across codecs or variable-frame-rate sources. CLI JSON reports record parameters; importing them into the web app is not currently supported.
 
 ## License and free use
 
