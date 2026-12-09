@@ -51,7 +51,7 @@ tongping batch --config jobs.json --out ./results --jobs 2 --json
 | 操作 | 快捷键 |
 | --- | --- |
 | 播放 / 暂停 | 空格 |
-| 前后微调 1 帧 | ← / → |
+| 前后跳转 5 秒 | ← / → |
 | 前后跳转 1 秒 | Shift + ← / → |
 | 保存当前画面位置 | M |
 

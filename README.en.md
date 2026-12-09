@@ -51,7 +51,7 @@ Keyboard shortcuts:
 | Action | Shortcut |
 | --- | --- |
 | Play / pause | Space |
-| Step back / forward one frame | ← / → |
+| Jump back / forward 5 seconds | ← / → |
 | Jump back / forward one second | Shift + ← / → |
 | Bookmark the current position | M |
 
