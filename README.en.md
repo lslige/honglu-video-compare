@@ -15,8 +15,9 @@ Videos are processed in your browser on your own device and are not uploaded to 
 ## Features
 
 - **Synchronized viewing**: load 2–4 videos with shared playback controls. Layout adapts to video count, aspect ratios, and window width.
+- **Single-video playback**: click a video to play or pause it alone while the others stay paused. Audio follows automatically. The bottom play button restores synchronized playback without changing saved offsets.
 - **Three comparison modes**: view videos separately, drag a wipe divider between two sources, or highlight their RGB differences.
-- **Frame stepping and offsets**: choose 1, 5, 10, or 30 frames per step; the default is 5. Drag the ruler or enter a frame offset to adjust one video independently.
+- **Frame stepping and offsets**: choose 1, 5, 10, or 30 frames per step; the default is 5. Drag the ruler or use the pencil button to enter a frame offset. The ruler, input, and reset controls share one row, leaving more space for the video.
 - **Loops and bookmarks**: repeat the nearby 5 seconds with one click or choose your own range. Save the current position and add notes later.
 - **Screenshots at a shared moment**: copy the image directly or download a PNG contact sheet that preserves each video's aspect ratio, with file names and a master-time header. Press Esc to close the preview.
 - **Audio, themes, and languages**: choose which video to listen to, switch between paper white and neutral charcoal, and use one of 11 interface languages.
@@ -41,7 +42,7 @@ With `--json`, stdout contains one JSON object and progress goes to stderr. Conc
 ## Getting started
 
 1. Open the [web app](https://lslige.github.io/honglu-video-compare/), select your videos, or drag files into the window.
-2. Press Play. If you need to align sources, adjust the offset below the relevant video; the other sources keep their offsets.
+2. Press the bottom Play button to start all videos in sync, or click a video to play it alone. During single-video playback, the timeline and seek controls affect only that video. Press the bottom Play button to return to synchronized playback. Adjust the offset below a video when alignment is needed.
 3. Choose a comparison mode, or use loops, bookmarks, and exports to inspect details.
 
 For offline use, download the [latest release](https://github.com/lslige/honglu-video-compare/releases/latest), extract the entire package, and open `index.html` in Chrome. Keep its `assets` directory and license files alongside it.
@@ -51,6 +52,7 @@ Keyboard shortcuts:
 | Action | Shortcut |
 | --- | --- |
 | Play / pause | Space |
+| Play / pause one video | Click the video, or press Enter / Space while its frame is focused |
 | Jump back / forward 5 seconds | ← / → |
 | Jump back / forward one second | Shift + ← / → |
 | Bookmark the current position | M |
